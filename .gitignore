@@ -1,0 +1,13 @@
+# Node.js
+node_modules/
+.env
+.DS_Store
+
+# React frontend
+plantify-frontend/node_modules/
+plantify-frontend/build/
+plantify-frontend/.env
+
+# Backend
+plantify-backend/node_modules/
+plantify-backend/.env
